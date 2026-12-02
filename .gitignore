@@ -27,5 +27,3 @@ go.work
 
 # Directory reserved for local dev files: config files, scripts, anything for individual local dev.
 .local/
-config.bat
-node_modules
